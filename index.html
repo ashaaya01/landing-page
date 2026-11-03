@@ -9,69 +9,50 @@
 <style>
 body{margin:0}
 html{scroll-behavior:smooth}
-a{color:#0B6B5D}a:hover{color:#074F44}
+:root{--bg:#F7F8FA;--surface:#FFFFFF;--ink:#0E1B2B;--muted:#3C4A5C;--muted2:#5A6779;--line:#DDE3EB;--line2:#C5CDD8;--accent:#0B6B5D;--accent-hover:#074F44;--onaccent:#FFFFFF;--hero-card:#0E1B2B;--node:#16314A;color-scheme:light dark}
+@media (prefers-color-scheme: dark){:root{--bg:#0A1420;--surface:#101E2E;--ink:#E8EEF4;--muted:#B4C2D1;--muted2:#93A4B6;--line:#24384C;--line2:#34506A;--accent:#4FD1B5;--accent-hover:#8FE8D3;--onaccent:#0A1420;--hero-card:#14283D;--node:#0E1B2B}}
+body{background:var(--bg)}
+input,textarea{background:var(--bg);color:var(--ink)}
+a{color:var(--accent)}a:hover{color:var(--accent-hover)}
 @supports (animation-timeline: scroll()){.to-top{opacity:0;pointer-events:none;animation:to-top-show linear both;animation-timeline:scroll(root);animation-range:0 360px}}
 @keyframes to-top-show{from{opacity:0;pointer-events:none}to{opacity:1;pointer-events:auto}}
 [hidden]{display:none !important}
-body{background:#F7F8FA}
-.sc-view{overflow:hidden;touch-action:pan-y;border-radius:12px}
-.sc-track{display:flex;transition:transform .55s cubic-bezier(.4,0,.2,1)}
-.sc-panel{flex:0 0 100%;min-width:0;box-sizing:border-box;display:flex;flex-direction:column;gap:16px}
-.sc-dots{display:flex;justify-content:center;gap:4px;margin-top:-8px}
-.sc-pg{width:44px;height:44px;padding:0;border:0;background:none;cursor:pointer;display:grid;place-items:center}
-.sc-pg span{display:block;width:10px;height:10px;border-radius:5px;background:#2C5A73;transition:width .3s,background .3s}
-.sc-pg[aria-current="true"] span{width:28px;background:#4FD1B5}
-.sc-pg:focus-visible{outline:2px solid #F5B83D;outline-offset:-4px;border-radius:8px}
-.sc-e{fill:none;stroke:#2C5A73;stroke-width:2}
-.sc-n rect{fill:#16314A;stroke:#2C5A73;stroke-width:2;transition:fill .25s,stroke .25s}
-.sc-n text{fill:#D5E0EA;font:500 13px Manrope,Arial,sans-serif;text-anchor:middle;dominant-baseline:central}
-.sc-n.te rect{fill:#0B6B5D;stroke:#4FD1B5}
-.sc-n.am rect{fill:#4A3612;stroke:#F5B83D}
-.sc-n.co rect{fill:#4D231B;stroke:#FF9C80}
-.sc-dot{display:none}
-.sc-chip{padding:3px 12px;border-radius:6px;font-weight:600;font-size:13px;background:#123A33;color:#4FD1B5}
-.sc-chip.w{background:#4A3612;color:#F5B83D}
-.sc-chip.d{background:#4D231B;color:#FF9C80}
-@media (prefers-reduced-motion:reduce){.sc-track,.sc-pg span,.sc-n rect{transition:none}}
 </style>
 </head>
 <body>
-<div style="font-family: Manrope, Arial, sans-serif; color: #0E1B2B; background: #F7F8FA; line-height: 1.6; overflow-wrap: break-word">
+<div style="font-family: Manrope, Arial, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.6; overflow-wrap: break-word">
 
 <div id="top" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; column-gap: 24px; row-gap: 4px; padding: 16px clamp(20px, 5vw, 64px); max-width: 1312px; margin: 0 auto; box-sizing: border-box">
 <div style="display: flex; flex-direction: column; gap: 2px">
-<div style="font-family: Sora, Arial, sans-serif; font-weight: 700; font-size: 24px; color: #0E1B2B">Track<span style="color: #0B6B5D">Revo</span><sup style="font-size: 11px; font-weight: 600; margin-left: 2px">TM</sup></div>
-<div style="font-size: 12px; font-weight: 500; color: #5A6779">Where Every Serial Number Tells A Story<sup style="font-size: 8px">TM</sup></div>
+<div style="font-family: Sora, Arial, sans-serif; font-weight: 700; font-size: 24px; color: var(--ink)">Track<span style="color: var(--accent)">Revo</span><sup style="font-size: 11px; font-weight: 600; margin-left: 2px">TM</sup></div>
+<div style="font-size: 12px; font-weight: 500; color: var(--muted2)">Where Every Serial Number Tells A Story</div>
 </div>
 <div style="display: flex; flex-wrap: wrap; column-gap: 24px; align-items: center; font-size: 15px; font-weight: 500">
-<a href="#how" style="text-decoration: none; color: #0E1B2B; min-height: 44px; display: inline-flex; align-items: center">How it works</a>
-<a href="#solutions" style="text-decoration: none; color: #0E1B2B; min-height: 44px; display: inline-flex; align-items: center">Solutions</a>
-<a href="#trust" style="text-decoration: none; color: #0E1B2B; min-height: 44px; display: inline-flex; align-items: center">Security &amp; trust</a>
-<a href="#contact" style="text-decoration: none; color: #0E1B2B; min-height: 44px; display: inline-flex; align-items: center">Contact us</a>
+<a href="#how" style="text-decoration: none; color: var(--ink); min-height: 44px; display: inline-flex; align-items: center">How it works</a>
+<a href="#solutions" style="text-decoration: none; color: var(--ink); min-height: 44px; display: inline-flex; align-items: center">Solutions</a>
+<a href="#trust" style="text-decoration: none; color: var(--ink); min-height: 44px; display: inline-flex; align-items: center">Security &amp; trust</a>
+<a href="#contact" style="text-decoration: none; color: var(--ink); min-height: 44px; display: inline-flex; align-items: center">Contact us</a>
 </div>
 </div>
 
 <div id="hero" style="max-width: 1312px; margin: 0 auto; padding: clamp(40px, 8vw, 96px) clamp(20px, 5vw, 64px) clamp(56px, 9vw, 104px); box-sizing: border-box; display: flex; flex-wrap: wrap; gap: clamp(32px, 6vw, 56px); align-items: center">
 <div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 20px">
-<div style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #0B6B5D">Banknote serial verification</div>
+<div style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent)">Banknote serial verification</div>
 <h1 style="margin: 0; font-family: Sora, Arial, sans-serif; font-size: clamp(32px, 8.5vw, 56px); line-height: 1.12; font-weight: 700">Know every note is genuine, before it changes hands.</h1>
-<p style="margin: 0; font-size: clamp(17px, 2.4vw, 20px); color: #3C4A5C; max-width: 560px">TrackRevo<sup style="font-size: 0.55em; line-height: 0">TM</sup> connects central banks, commercial banks, cash-handling businesses and the public to one trusted record of issued banknotes, so stolen and counterfeit cash is caught at the counter instead of after the loss.</p>
+<p style="margin: 0; font-size: clamp(17px, 2.4vw, 20px); color: var(--muted); max-width: 560px">TrackRevo<sup style="font-size: 0.55em; line-height: 0">TM</sup> connects central banks, commercial banks, cash-handling businesses and the public to one trusted record of issued banknotes, so stolen and counterfeit cash is caught at the counter instead of after the loss.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px; padding-top: 8px">
 <div style="flex: 1 1 200px; position: relative">
-<button data-act="toggle" style="width: 100%; background: none; font: inherit; cursor: pointer; box-sizing: border-box; min-height: 52px; display: flex; align-items: center; justify-content: center; gap: 8px; text-align: center; color: #0E1B2B; padding: 12px 24px; border-radius: 8px; border: 1.5px solid #C5CDD8; font-weight: 600">Watch Video <span aria-hidden="true">&#9662;</span></button>
-<div id="menu" hidden style="position: absolute; top: calc(100% + 8px); left: 0; right: 0; z-index: 5; background: #FFFFFF; border: 1px solid #DDE3EB; border-radius: 10px; box-shadow: 0 8px 24px rgba(14, 27, 43, 0.14); overflow: hidden">
-<button data-act="open-en" style="width: 100%; box-sizing: border-box; background: none; border: 0; font: inherit; text-align: start; display: flex; align-items: center; min-height: 48px; padding: 0 20px; text-decoration: none; color: #0E1B2B; font-weight: 600; cursor: pointer">English</button>
-<button data-act="open-ar" lang="ar" dir="rtl" style="width: 100%; box-sizing: border-box; background: none; border: 0; font: inherit; text-align: start; display: flex; align-items: center; min-height: 48px; padding: 0 20px; text-decoration: none; color: #0E1B2B; font-weight: 600; border-top: 1px solid #EEF1F5; cursor: pointer">&#1575;&#1604;&#1593;&#1585;&#1576;&#1610;&#1577;</button>
+<button data-act="toggle" style="width: 100%; background: none; font: inherit; cursor: pointer; box-sizing: border-box; min-height: 52px; display: flex; align-items: center; justify-content: center; gap: 8px; text-align: center; color: var(--ink); padding: 12px 24px; border-radius: 8px; border: 1.5px solid var(--line2); font-weight: 600">Watch Video <span aria-hidden="true">&#9662;</span></button>
+<div id="menu" hidden style="position: absolute; top: calc(100% + 8px); left: 0; right: 0; z-index: 5; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 8px 24px rgba(14, 27, 43, 0.14); overflow: hidden">
+<button data-act="open-en" style="width: 100%; box-sizing: border-box; background: none; border: 0; font: inherit; text-align: start; display: flex; align-items: center; min-height: 48px; padding: 0 20px; text-decoration: none; color: var(--ink); font-weight: 600; cursor: pointer">English</button>
+<button data-act="open-ar" lang="ar" dir="rtl" style="width: 100%; box-sizing: border-box; background: none; border: 0; font: inherit; text-align: start; display: flex; align-items: center; min-height: 48px; padding: 0 20px; text-decoration: none; color: var(--ink); font-weight: 600; border-top: 1px solid var(--line); cursor: pointer">&#1575;&#1604;&#1593;&#1585;&#1576;&#1610;&#1577;</button>
 </div>
 
 </div>
-<a href="#contact" style="flex: 1 1 200px; box-sizing: border-box; min-height: 52px; display: flex; align-items: center; justify-content: center; text-align: center; text-decoration: none; background: #0B6B5D; color: #FFFFFF; padding: 12px 24px; border-radius: 8px; font-weight: 600">Contact us</a>
+<a href="#contact" style="flex: 1 1 200px; box-sizing: border-box; min-height: 52px; display: flex; align-items: center; justify-content: center; text-align: center; text-decoration: none; background: var(--accent); color: var(--onaccent); padding: 12px 24px; border-radius: 8px; font-weight: 600">Contact us</a>
 </div>
 </div>
-<div id="sc-card" style="flex: 1 1 300px; border-radius: 16px; background: #0E1B2B; color: #FFFFFF; padding: clamp(20px, 5vw, 32px); box-sizing: border-box; display: flex; flex-direction: column; gap: 16px">
-<div class="sc-view" id="sc-view" aria-roledescription="carousel" aria-label="TrackRevo animations">
-<div class="sc-track" id="sc-track">
-<div class="sc-panel" id="sc-1" role="group" aria-roledescription="slide" aria-label="1 of 2: how it connects">
+<div style="flex: 1 1 300px; border-radius: 16px; background: var(--hero-card); color: #FFFFFF; padding: clamp(20px, 5vw, 32px); box-sizing: border-box; display: flex; flex-direction: column; gap: 16px">
 <svg viewBox="0 0 400 290" role="img" aria-label="Diagram: the central bank sits at the center, sharing serial data with banks and branches, cash businesses and the consumer/public app. Reports flow back to the central bank." style="width: 100%; max-width: 360px; height: auto; margin: 0 auto; display: block" xmlns="http://www.w3.org/2000/svg">
 <g fill="none" stroke="#2C5A73" stroke-width="2">
 <path d="M200 108 L200 58"/>
@@ -83,7 +64,7 @@ body{background:#F7F8FA}
 <animate attributeName="opacity" values="0.55;0" dur="3s" repeatCount="indefinite"/>
 </rect>
 <rect x="90" y="108" width="220" height="72" rx="16" fill="#0B6B5D" stroke="#4FD1B5" stroke-width="3"/>
-<g fill="#16314A" stroke="#2C5A73" stroke-width="2">
+<g style="fill: var(--node)" stroke="#2C5A73" stroke-width="2">
 <rect x="110" y="10" width="180" height="48" rx="12"/>
 <rect x="16" y="232" width="168" height="48" rx="12"/>
 <rect x="216" y="232" width="168" height="48" rx="12"/>
@@ -109,42 +90,6 @@ body{background:#F7F8FA}
 <div style="display: flex; align-items: center; gap: 8px"><div style="width: 10px; height: 10px; flex: none; border-radius: 50%; background: #F5B83D"></div>Reports from the field</div>
 </div>
 </div>
-<div class="sc-panel" id="sc-2" role="group" aria-roledescription="slide" aria-label="2 of 2: theft alert" aria-hidden="true">
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; font-size: 14px; color: #B8C5D3">
-<span>Serial XK 48271906</span><span class="sc-chip" id="sc-chip">Active</span>
-</div>
-<svg id="sc-svg" viewBox="0 0 400 262" role="img" aria-label="Animation: a branch reports a theft, a manager approves it, the central bank marks the serial under review, and the update is pushed to every connected bank, cash business, branch and public app." style="width: 100%; max-width: 360px; height: auto; margin: 0 auto; display: block" xmlns="http://www.w3.org/2000/svg">
-<path id="sc-r" class="sc-e" d="M14 228 L6 228 L6 32 L130 32"/>
-<path id="sc-ca" class="sc-e" d="M200 50 L57 110"/>
-<path id="sc-cb" class="sc-e" d="M200 50 L153 110"/>
-<path id="sc-ct" class="sc-e" d="M200 50 L249 110"/>
-<path id="sc-cp" class="sc-e" d="M200 50 L345 110"/>
-<path id="sc-ab" class="sc-e" d="M57 146 L57 210"/>
-<path id="sc-bb" class="sc-e" d="M153 146 L153 210"/>
-<g class="sc-n te" id="sc-nc"><rect x="130" y="14" width="140" height="36" rx="10"/><text x="200" y="32">Central Hub</text></g>
-<g class="sc-n" id="sc-na"><rect x="14" y="110" width="86" height="36" rx="10"/><text x="57" y="128">Bank A hub</text></g>
-<g class="sc-n" id="sc-nb"><rect x="110" y="110" width="86" height="36" rx="10"/><text x="153" y="128">Bank B hub</text></g>
-<g class="sc-n" id="sc-nt"><rect x="206" y="110" width="86" height="36" rx="10"/><text x="249" y="128">Tablets</text></g>
-<g class="sc-n" id="sc-np"><rect x="302" y="110" width="86" height="36" rx="10"/><text x="345" y="128">Public app</text></g>
-<g class="sc-n" id="sc-ba"><rect x="14" y="210" width="86" height="36" rx="10"/><text x="57" y="228">Branch</text></g>
-<g class="sc-n" id="sc-bbn"><rect x="110" y="210" width="86" height="36" rx="10"/><text x="153" y="228">Branch</text></g>
-<circle class="sc-dot" id="d-r" r="5" fill="#F5B83D"/>
-<circle class="sc-dot" id="d-ca" r="5" fill="#4FD1B5"/>
-<circle class="sc-dot" id="d-cb" r="5" fill="#4FD1B5"/>
-<circle class="sc-dot" id="d-ct" r="5" fill="#4FD1B5"/>
-<circle class="sc-dot" id="d-cp" r="5" fill="#4FD1B5"/>
-<circle class="sc-dot" id="d-ab" r="5" fill="#4FD1B5"/>
-<circle class="sc-dot" id="d-bb" r="5" fill="#4FD1B5"/>
-</svg>
-<p id="sc-cap" style="margin: 0; font-size: 14px; line-height: 1.5; color: #D5E0EA; min-height: 3em"></p>
-</div>
-</div>
-</div>
-<div class="sc-dots" role="group" aria-label="Choose an animation">
-<button class="sc-pg" id="dot-1" type="button" aria-label="Show animation 1: how it connects" aria-current="true"><span></span></button>
-<button class="sc-pg" id="dot-2" type="button" aria-label="Show animation 2: theft alert"><span></span></button>
-</div>
-</div>
 </div>
 
 
@@ -159,7 +104,7 @@ body{background:#F7F8FA}
 <button data-act="close" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0; background: none; border: 0; color: #FFFFFF; font: inherit; font-size: 15px; font-weight: 600; text-decoration: underline; cursor: pointer">Close &#10005;</button>
 </div>
 </div>
-<div class="yt" data-id="vs0-hHgVBVQ" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 12px; overflow: hidden; background: #0E1B2B"></div>
+<div class="yt" data-id="vs0-hHgVBVQ" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 12px; overflow: hidden; background: var(--hero-card)"></div>
 </div>
 </div>
 
@@ -173,30 +118,30 @@ body{background:#F7F8FA}
 <button data-act="close" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0; background: none; border: 0; color: #FFFFFF; font: inherit; font-size: 15px; font-weight: 600; text-decoration: underline; cursor: pointer">Close &#10005;</button>
 </div>
 </div>
-<div class="yt" data-id="T84owZOyWT8" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 12px; overflow: hidden; background: #0E1B2B"></div>
+<div class="yt" data-id="T84owZOyWT8" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 12px; overflow: hidden; background: var(--hero-card)"></div>
 </div>
 </div>
 
 
-<div style="background: #FFFFFF; padding: clamp(56px, 9vw, 88px) 0">
+<div style="background: var(--surface); padding: clamp(56px, 9vw, 88px) 0">
 <div style="max-width: 1312px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 64px); box-sizing: border-box; display: flex; flex-direction: column; gap: clamp(32px, 5vw, 48px)">
 <div style="max-width: 720px; display: flex; flex-direction: column; gap: 16px">
-<h2 style="margin: 0; font-family: Sora, Arial, sans-serif; font-size: clamp(26px, 6.5vw, 40px); line-height: 1.18"><span style="color: #0B6B5D">The Status Quo:</span> Cash fraud is hard to see until it is too late.</h2>
-<p style="margin: 0; font-size: clamp(16px, 2.2vw, 18px); color: #3C4A5C">Today, a stolen or counterfeit note looks like any other. Banks and businesses have no shared way to check a note, report a problem, or learn from what others have found.</p>
+<h2 style="margin: 0; font-family: Sora, Arial, sans-serif; font-size: clamp(26px, 6.5vw, 40px); line-height: 1.18"><span style="color: var(--accent)">The Status Quo:</span> Cash fraud is hard to see until it is too late.</h2>
+<p style="margin: 0; font-size: clamp(16px, 2.2vw, 18px); color: var(--muted)">Today, a stolen or counterfeit note looks like any other. Banks and businesses have no shared way to check a note, report a problem, or learn from what others have found.</p>
 </div>
 <div style="display: flex; flex-direction: column; gap: 16px">
 <div style="display: flex; flex-wrap: wrap; gap: 16px">
-<div style="flex: 1 1 260px; border: 1px solid #DDE3EB; border-radius: 12px; padding: clamp(20px, 4vw, 32px); display: flex; flex-direction: column; gap: 12px">
+<div style="flex: 1 1 260px; border: 1px solid var(--line); border-radius: 12px; padding: clamp(20px, 4vw, 32px); display: flex; flex-direction: column; gap: 12px">
 <h3 style="margin: 0; font-family: Sora, Arial, sans-serif; font-size: 20px">No shared record</h3>
-<p style="margin: 0; color: #3C4A5C">Each institution works alone, so a note flagged in one place can be accepted in another.</p>
+<p style="margin: 0; color: var(--muted)">Each institution works alone, so a note flagged in one place can be accepted in another.</p>
 </div>
-<div style="flex: 1 1 260px; border: 1px solid #DDE3EB; border-radius: 12px; padding: clamp(20px, 4vw, 32px); display: flex; flex-direction: column; gap: 12px">
+<div style="flex: 1 1 260px; border: 1px solid var(--line); border-radius: 12px; padding: clamp(20px, 4vw, 32px); display: flex; flex-direction: column; gap: 12px">
 <h3 style="margin: 0; font-family: Sora, Arial, sans-serif; font-size: 20px">Slow reporting</h3>
-<p style="margin: 0; color: #3C4A5C">Theft is reported by phone and on paper, so other banks hear about it too late to act.</p>
+<p style="margin: 0; color: var(--muted)">Theft is reported by phone and on paper, so other banks hear about it too late to act.</p>
 </div>
-<div style="flex: 1 1 260px; border: 1px solid #DDE3EB; border-radius: 12px; padding: clamp(20px, 4vw, 32px); display: flex; flex-direction: column; gap: 12px">
+<div style="flex: 1 1 260px; border: 1px solid var(--line); border-radius: 12px; padding: clamp(20px, 4vw, 32px); display: flex; flex-direction: column; gap: 12px">
 <h3 style="margin: 0; font-family: Sora, Arial, sans-serif; font-size: 20px">Little visibility</h3>
-<p style="margin: 0; color: #3C4A5C">Central banks struggle to see how cash moves through the system or where problems start.</p>
+<p style="margin: 0; color: var(--muted)">Central banks struggle to see how cash moves through the system or where problems start.</p>
 </div>
 </div>
 </div>
@@ -206,46 +151,46 @@ body{background:#F7F8FA}
 <div id="how" style="max-width: 1312px; margin: 0 auto; padding: clamp(56px, 10vw, 96px) clamp(20px, 5vw, 64px); box-sizing: border-box; display: flex; flex-direction: column; gap: clamp(32px, 5vw, 48px)">
 <div style="max-width: 720px; display: flex; flex-direction: column; gap: 16px">
 <h2 style="margin: 0; font-family: Sora, Arial, sans-serif; font-size: clamp(26px, 6.5vw, 40px); line-height: 1.18">One trusted record, connected end to end.</h2>
-<p style="margin: 0; font-size: clamp(16px, 2.2vw, 18px); color: #3C4A5C">TrackRevo<sup style="font-size: 0.55em; line-height: 0">TM</sup> links everyone who handles cash to the central bank that issues it.</p>
+<p style="margin: 0; font-size: clamp(16px, 2.2vw, 18px); color: var(--muted)">TrackRevo<sup style="font-size: 0.55em; line-height: 0">TM</sup> links everyone who handles cash to the central bank that issues it.</p>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 32px 24px">
 <div style="flex: 1 1 260px; display: flex; flex-direction: column; gap: 12px">
-<div style="width: 48px; height: 48px; border-radius: 50%; background: #0B6B5D; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: Sora, Arial, sans-serif; font-weight: 700">1</div>
+<div style="width: 48px; height: 48px; border-radius: 50%; background: var(--accent); color: var(--onaccent); display: flex; align-items: center; justify-content: center; font-family: Sora, Arial, sans-serif; font-weight: 700">1</div>
 <h3 style="margin: 0; font-family: Sora, Arial, sans-serif; font-size: 22px">The central bank issues and records</h3>
-<p style="margin: 0; color: #3C4A5C">The central bank keeps the official record of issued banknotes and manages the entities allowed to take part.</p>
+<p style="margin: 0; color: var(--muted)">The central bank keeps the official record of issued banknotes and manages the entities allowed to take part.</p>
 </div>
 <div style="flex: 1 1 260px; display: flex; flex-direction: column; gap: 12px">
-<div style="width: 48px; height: 48px; border-radius: 50%; background: #0B6B5D; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: Sora, Arial, sans-serif; font-weight: 700">2</div>
+<div style="width: 48px; height: 48px; border-radius: 50%; background: var(--accent); color: var(--onaccent); display: flex; align-items: center; justify-content: center; font-family: Sora, Arial, sans-serif; font-weight: 700">2</div>
 <h3 style="margin: 0; font-family: Sora, Arial, sans-serif; font-size: 22px">Banks and businesses verify</h3>
-<p style="margin: 0; color: #3C4A5C">Tellers, ATMs and counting equipment check notes on the spot and report suspected theft or flagged deposits.</p>
+<p style="margin: 0; color: var(--muted)">Tellers, ATMs and counting equipment check notes on the spot and report suspected theft or flagged deposits.</p>
 </div>
 <div style="flex: 1 1 260px; display: flex; flex-direction: column; gap: 12px">
-<div style="width: 48px; height: 48px; border-radius: 50%; background: #0B6B5D; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: Sora, Arial, sans-serif; font-weight: 700">3</div>
+<div style="width: 48px; height: 48px; border-radius: 50%; background: var(--accent); color: var(--onaccent); display: flex; align-items: center; justify-content: center; font-family: Sora, Arial, sans-serif; font-weight: 700">3</div>
 <h3 style="margin: 0; font-family: Sora, Arial, sans-serif; font-size: 22px">Warnings spread fast</h3>
-<p style="margin: 0; color: #3C4A5C">Incident and discovery reports are filed and reviewed in one place, so a flagged note is shared with every connected participant within moments.</p>
+<p style="margin: 0; color: var(--muted)">Incident and discovery reports are filed and reviewed in one place, so a flagged note is shared with every connected participant within moments.</p>
 </div>
 </div>
 </div>
 
-<div id="solutions" style="background: #FFFFFF; padding: clamp(56px, 10vw, 96px) 0">
+<div id="solutions" style="background: var(--surface); padding: clamp(56px, 10vw, 96px) 0">
 <div style="max-width: 1312px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 64px); box-sizing: border-box; display: flex; flex-direction: column; gap: clamp(32px, 5vw, 48px)">
 <h2 style="margin: 0; font-family: Sora, Arial, sans-serif; font-size: clamp(26px, 6.5vw, 40px); line-height: 1.18; max-width: 720px">Built for everyone who touches cash.</h2>
 <div style="display: flex; flex-wrap: wrap; gap: 16px">
-<div style="flex: 1 1 260px; background: #F7F8FA; border-radius: 12px; padding: clamp(20px, 4vw, 32px); display: flex; flex-direction: column; gap: 12px">
+<div style="flex: 1 1 260px; background: var(--bg); border-radius: 12px; padding: clamp(20px, 4vw, 32px); display: flex; flex-direction: column; gap: 12px">
 <h3 style="margin: 0; font-family: Sora, Arial, sans-serif; font-size: 20px">Central banks</h3>
-<p style="margin: 0; color: #3C4A5C">Manage participants, follow reports as they come in, and understand how cash moves, with each country's data kept fully separate.</p>
+<p style="margin: 0; color: var(--muted)">Manage participants, follow reports as they come in, and understand how cash moves, with each country's data kept fully separate.</p>
 </div>
-<div style="flex: 1 1 260px; background: #F7F8FA; border-radius: 12px; padding: clamp(20px, 4vw, 32px); display: flex; flex-direction: column; gap: 12px">
+<div style="flex: 1 1 260px; background: var(--bg); border-radius: 12px; padding: clamp(20px, 4vw, 32px); display: flex; flex-direction: column; gap: 12px">
 <h3 style="margin: 0; font-family: Sora, Arial, sans-serif; font-size: 20px">Banks &amp; branches</h3>
-<p style="margin: 0; color: #3C4A5C">Verify notes at every teller and ATM, manage cash inventory, and handle incident reports with an approval step built in.</p>
+<p style="margin: 0; color: var(--muted)">Verify notes at every teller and ATM, manage cash inventory, and handle incident reports with an approval step built in.</p>
 </div>
-<div style="flex: 1 1 260px; background: #F7F8FA; border-radius: 12px; padding: clamp(20px, 4vw, 32px); display: flex; flex-direction: column; gap: 12px">
+<div style="flex: 1 1 260px; background: var(--bg); border-radius: 12px; padding: clamp(20px, 4vw, 32px); display: flex; flex-direction: column; gap: 12px">
 <h3 style="margin: 0; font-family: Sora, Arial, sans-serif; font-size: 20px">Smaller cash businesses</h3>
-<p style="margin: 0; color: #3C4A5C">Currency exchange houses and similar businesses get the same protection from a tablet app, with no server to run.</p>
+<p style="margin: 0; color: var(--muted)">Currency exchange houses and similar businesses get the same protection from a tablet app, with no server to run.</p>
 </div>
-<div style="flex: 1 1 260px; background: #F7F8FA; border-radius: 12px; padding: clamp(20px, 4vw, 32px); display: flex; flex-direction: column; gap: 12px">
+<div style="flex: 1 1 260px; background: var(--bg); border-radius: 12px; padding: clamp(20px, 4vw, 32px); display: flex; flex-direction: column; gap: 12px">
 <h3 style="margin: 0; font-family: Sora, Arial, sans-serif; font-size: 20px">The public</h3>
-<p style="margin: 0; color: #3C4A5C">Point a phone at a banknote to check its serial number and report anything suspicious in a few taps.</p>
+<p style="margin: 0; color: var(--muted)">Point a phone at a banknote to check its serial number and report anything suspicious in a few taps.</p>
 </div>
 </div>
 </div>
@@ -254,59 +199,70 @@ body{background:#F7F8FA}
 <div id="trust" style="max-width: 1312px; margin: 0 auto; padding: clamp(56px, 10vw, 96px) clamp(20px, 5vw, 64px); box-sizing: border-box; display: flex; flex-wrap: wrap; gap: clamp(32px, 6vw, 56px); align-items: flex-start">
 <div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 16px">
 <h2 style="margin: 0; font-family: Sora, Arial, sans-serif; font-size: clamp(26px, 6.5vw, 40px); line-height: 1.18">Security and privacy by design.</h2>
-<p style="margin: 0; font-size: clamp(16px, 2.2vw, 18px); color: #3C4A5C">Handling money data calls for care. TrackRevo<sup style="font-size: 0.55em; line-height: 0">TM</sup> is built so each party sees only what it needs.</p>
+<p style="margin: 0; font-size: clamp(16px, 2.2vw, 18px); color: var(--muted)">Handling money data calls for care. TrackRevo<sup style="font-size: 0.55em; line-height: 0">TM</sup> is built so each party sees only what it needs.</p>
 </div>
 <div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 24px">
-<div style="border-left: 4px solid #0B6B5D; padding-left: 20px">
+<div style="border-left: 4px solid var(--accent); padding-left: 20px">
 <h3 style="margin: 0 0 4px; font-family: Sora, Arial, sans-serif; font-size: 18px">Customer data stays local</h3>
-<p style="margin: 0; color: #3C4A5C">Customer-level cash records remain with each institution. Only anonymised movement data reaches the central bank.</p>
+<p style="margin: 0; color: var(--muted)">Customer-level cash records remain with each institution. Only anonymised movement data reaches the central bank.</p>
 </div>
-<div style="border-left: 4px solid #0B6B5D; padding-left: 20px">
+<div style="border-left: 4px solid var(--accent); padding-left: 20px">
 <h3 style="margin: 0 0 4px; font-family: Sora, Arial, sans-serif; font-size: 18px">Separate by country</h3>
-<p style="margin: 0; color: #3C4A5C">Each central bank operates in its own silo, with no data shared across borders.</p>
+<p style="margin: 0; color: var(--muted)">Each central bank operates in its own silo, with no data shared across borders.</p>
 </div>
-<div style="border-left: 4px solid #0B6B5D; padding-left: 20px">
+<div style="border-left: 4px solid var(--accent); padding-left: 20px">
 <h3 style="margin: 0 0 4px; font-family: Sora, Arial, sans-serif; font-size: 18px">Controlled access</h3>
-<p style="margin: 0; color: #3C4A5C">Role-based access, reviewed reports and the ability to suspend any participant instantly keep the network trustworthy.</p>
+<p style="margin: 0; color: var(--muted)">Role-based access, reviewed reports and the ability to suspend any participant instantly keep the network trustworthy.</p>
 </div>
 </div>
 </div>
 
-<div id="contact" style="background: #FFFFFF; padding: clamp(56px, 10vw, 96px) 0">
+<div id="contact" style="background: var(--surface); padding: clamp(56px, 10vw, 96px) 0">
 <div style="max-width: 1312px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 64px); box-sizing: border-box; display: flex; flex-wrap: wrap; gap: clamp(32px, 6vw, 56px); align-items: flex-start">
 <div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 16px">
 <h2 style="margin: 0; font-family: Sora, Arial, sans-serif; font-size: clamp(26px, 6.5vw, 40px); line-height: 1.18">Get in touch.</h2>
-<p style="margin: 0; font-size: clamp(16px, 2.2vw, 18px); color: #3C4A5C">Questions about TrackRevo<sup style="font-size: 0.55em; line-height: 0">TM</sup>, or interested in bringing it to your institution? Send us a message or write to <a href="mailto:info@trackrevo.com">info@trackrevo.com</a>.</p>
+<p style="margin: 0; font-size: clamp(16px, 2.2vw, 18px); color: var(--muted)">Questions about TrackRevo<sup style="font-size: 0.55em; line-height: 0">TM</sup>, or interested in bringing it to your institution? Send us a message or write to <a href="mailto:info@trackrevo.com">info@trackrevo.com</a>.</p>
 </div>
-<div style="flex: 1 1 320px; border: 1px solid #DDE3EB; border-radius: 12px; padding: clamp(20px, 4vw, 32px); box-sizing: border-box; display: flex; flex-direction: column; gap: 20px">
+<div style="flex: 1 1 320px; border: 1px solid var(--line); border-radius: 12px; padding: clamp(20px, 4vw, 32px); box-sizing: border-box; display: flex; flex-direction: column; gap: 20px">
 <div style="display: flex; flex-direction: column; gap: 6px">
 <label for="name" style="font-size: 14px; font-weight: 600">Name</label>
-<input id="name" type="text" style="font: inherit; font-size: 16px; width: 100%; box-sizing: border-box; min-height: 48px; padding: 12px 14px; border: 1.5px solid #C5CDD8; border-radius: 8px">
+<input id="name" type="text" style="font: inherit; font-size: 16px; width: 100%; box-sizing: border-box; min-height: 48px; padding: 12px 14px; border: 1.5px solid var(--line2); border-radius: 8px">
 </div>
 <div style="display: flex; flex-direction: column; gap: 6px">
 <label for="org" style="font-size: 14px; font-weight: 600">Organisation</label>
-<input id="org" type="text" style="font: inherit; font-size: 16px; width: 100%; box-sizing: border-box; min-height: 48px; padding: 12px 14px; border: 1.5px solid #C5CDD8; border-radius: 8px">
+<input id="org" type="text" style="font: inherit; font-size: 16px; width: 100%; box-sizing: border-box; min-height: 48px; padding: 12px 14px; border: 1.5px solid var(--line2); border-radius: 8px">
 </div>
 <div style="display: flex; flex-direction: column; gap: 6px">
 <label for="email" style="font-size: 14px; font-weight: 600">Work email</label>
-<input id="email" type="text" style="font: inherit; font-size: 16px; width: 100%; box-sizing: border-box; min-height: 48px; padding: 12px 14px; border: 1.5px solid #C5CDD8; border-radius: 8px">
+<input id="email" type="text" style="font: inherit; font-size: 16px; width: 100%; box-sizing: border-box; min-height: 48px; padding: 12px 14px; border: 1.5px solid var(--line2); border-radius: 8px">
 </div>
 <div style="display: flex; flex-direction: column; gap: 6px">
 <label for="msg" style="font-size: 14px; font-weight: 600">Message</label>
-<textarea id="msg" rows="4" style="font: inherit; font-size: 16px; width: 100%; box-sizing: border-box; padding: 12px 14px; border: 1.5px solid #C5CDD8; border-radius: 8px; resize: vertical"></textarea>
+<textarea id="msg" rows="4" style="font: inherit; font-size: 16px; width: 100%; box-sizing: border-box; padding: 12px 14px; border: 1.5px solid var(--line2); border-radius: 8px; resize: vertical"></textarea>
 </div>
-<a id="send" href="mailto:info@trackrevo.com" style="box-sizing: border-box; width: 100%; min-height: 52px; display: flex; align-items: center; justify-content: center; text-decoration: none; background: #0B6B5D; color: #FFFFFF; border-radius: 8px; font-weight: 600">Send message</a>
-<div style="font-size: 13px; color: #5A6779">This opens your email app with your message ready to send to info@trackrevo.com.</div>
+<a id="send" href="mailto:info@trackrevo.com" style="box-sizing: border-box; width: 100%; min-height: 52px; display: flex; align-items: center; justify-content: center; text-decoration: none; background: var(--accent); color: var(--onaccent); border-radius: 8px; font-weight: 600">Send message</a>
+<div style="font-size: 13px; color: var(--muted2)">This opens your email app with your message ready to send to info@trackrevo.com.</div>
 </div>
 </div>
 </div>
 
-<div style="max-width: 1312px; margin: 0 auto; padding: 32px clamp(20px, 5vw, 64px); box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; font-size: 14px; color: #5A6779">
+<div id="patent" style="max-width: 1312px; margin: 0 auto; padding: clamp(56px, 10vw, 96px) clamp(20px, 5vw, 64px); box-sizing: border-box; display: flex; flex-wrap: wrap; gap: clamp(32px, 6vw, 56px); align-items: flex-start">
+<div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-family: Sora, Arial, sans-serif; font-size: clamp(26px, 6.5vw, 40px); line-height: 1.18">Patent allowed.</h2>
+<p style="margin: 0; font-size: clamp(16px, 2.2vw, 18px); color: var(--muted)">The United States Patent and Trademark Office (USPTO) has allowed a patent for TrackRevo<sup style="font-size: 0.55em; line-height: 0">TM</sup> technology. Formal issuance is pending.</p>
+</div>
+<div style="flex: 1 1 320px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: clamp(20px, 4vw, 32px); box-sizing: border-box; display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent)">Allowed by the USPTO</div>
+<div style="font-family: Sora, Arial, sans-serif; font-size: clamp(22px, 5vw, 30px); font-weight: 600">U.S. Application No. 19/355,147</div>
+</div>
+</div>
+
+<div style="max-width: 1312px; margin: 0 auto; padding: 32px clamp(20px, 5vw, 64px); box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; font-size: 14px; color: var(--muted2)">
 <div>© 2026 TrackRevo<sup style="font-size: 0.55em; line-height: 0">TM</sup>. All rights reserved.</div>
 <div style="display: flex; flex-wrap: wrap; gap: 8px 24px"><a href="#how">How it works</a><a href="#solutions">Solutions</a><a href="#trust">Security &amp; trust</a></div>
 </div>
 
-<a href="#top" class="to-top" aria-label="Back to top" style="position: fixed; right: max(16px, env(safe-area-inset-right, 0px)); bottom: max(16px, env(safe-area-inset-bottom, 0px)); z-index: 10; width: 48px; height: 48px; border-radius: 50%; background: #0B6B5D; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 14px rgba(14, 27, 43, 0.28)"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
+<a href="#top" class="to-top" aria-label="Back to top" style="color: var(--onaccent); position: fixed; right: max(16px, env(safe-area-inset-right, 0px)); bottom: max(16px, env(safe-area-inset-bottom, 0px)); z-index: 10; width: 48px; height: 48px; border-radius: 50%; background: var(--accent); display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 14px rgba(14, 27, 43, 0.28)"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
 </div>
 
 <script>
@@ -349,105 +305,6 @@ send.href = 'mailto:info@trackrevo.com?subject=' + encodeURIComponent('Website i
 }
 ids.forEach(function (id) { document.getElementById(id).addEventListener('input', update); });
 update();
-})();
-(function () {
-var card = document.getElementById('sc-card');
-var view = document.getElementById('sc-view');
-var track = document.getElementById('sc-track');
-var dots = [document.getElementById('dot-1'), document.getElementById('dot-2')];
-var panels = [document.getElementById('sc-1'), document.getElementById('sc-2')];
-var chip = document.getElementById('sc-chip');
-var cap = document.getElementById('sc-cap');
-var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-var DUR = [8000, 10500], SETTLE = 500;
-var cur = 0, el = 0, hold = false, last = 0;
-var steps = [
-'A branch employee files a theft report.',
-'A manager reviews and approves it.',
-'The approved report goes straight to the central bank.',
-'The central bank marks the serial under review.',
-'Every bank, cash business and phone is updated at once.',
-'Done. A flagged note is now caught at the next counter.'
-];
-var lens = {};
-function $(id) { return document.getElementById(id); }
-function seg(t, a, b) { return Math.max(0, Math.min(1, (t - a) / (b - a))); }
-function cls(id, c) { $(id).setAttribute('class', 'sc-n' + (c ? ' ' + c : '')); }
-function dot(k, t, col) {
-var e = $('sc-' + k), d = $('d-' + k);
-if (lens[k] === undefined) { lens[k] = e.getTotalLength(); }
-e.style.stroke = t > 0 ? col : '';
-if (t > 0 && t < 1) {
-var p = e.getPointAtLength(lens[k] * t);
-d.setAttribute('cx', p.x); d.setAttribute('cy', p.y); d.style.display = 'block';
-} else { d.style.display = 'none'; }
-}
-function render2(t) {
-var s0 = t > 300, s1 = t > 1500, t3 = seg(t, 2700, 4200), s4 = t > 4400;
-var t5 = seg(t, 5300, 6300), t6 = seg(t, 6400, 7200), done = t >= 7400, n = 0;
-['nc', 'na', 'nb', 'nt', 'np', 'ba', 'bbn'].forEach(function (k) { cls('sc-' + k, ''); });
-cls('sc-nc', s4 ? 'co' : 'te');
-if (s0) { cls('sc-ba', 'am'); }
-dot('r', t3, '#F5B83D');
-[['ca', 'na'], ['cb', 'nb'], ['ct', 'nt'], ['cp', 'np']].forEach(function (x) {
-dot(x[0], t5, '#4FD1B5');
-if (t5 >= 1) { cls('sc-' + x[1], 'te'); n++; }
-});
-[['ab', 'ba'], ['bb', 'bbn']].forEach(function (x) {
-dot(x[0], t6, '#4FD1B5');
-if (t6 >= 1) { cls('sc-' + x[1], 'te'); n++; }
-});
-var step = done ? 5 : t5 > 0 ? 4 : s4 ? 3 : t3 > 0 ? 2 : s1 ? 1 : 0;
-cap.textContent = steps[step];
-chip.className = 'sc-chip' + (done ? '' : s4 ? ' d' : s1 ? ' w' : '');
-chip.textContent = done ? 'SN Database Synchronized' : s4 ? 'Under review' : s1 ? 'Active, report pending' : 'Active';
-}
-function show(i) {
-cur = (i + 2) % 2;
-el = reduce ? 0 : -SETTLE;
-track.style.transform = 'translateX(-' + (cur * 100) + '%)';
-dots.forEach(function (d, k) { d.setAttribute('aria-current', k === cur ? 'true' : 'false'); });
-panels.forEach(function (p, k) {
-p.setAttribute('aria-hidden', k === cur ? 'false' : 'true');
-p.inert = k !== cur;
-});
-if (cur === 1) { render2(reduce ? 8000 : 0); }
-}
-dots.forEach(function (d, i) {
-d.addEventListener('click', function () { show(i); });
-d.addEventListener('keydown', function (e) {
-if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
-var j = 1 - i; show(j); dots[j].focus(); e.preventDefault();
-}
-});
-});
-var sx = null;
-view.addEventListener('pointerdown', function (e) { if (e.pointerType !== 'mouse') { sx = e.clientX; } });
-view.addEventListener('pointerup', function (e) {
-if (sx === null) { return; }
-var dx = e.clientX - sx; sx = null;
-if (Math.abs(dx) > 50) { show(cur + (dx < 0 ? 1 : -1)); }
-});
-view.addEventListener('pointercancel', function () { sx = null; });
-card.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') { hold = true; } });
-card.addEventListener('pointerleave', function () { hold = false; });
-card.addEventListener('focusin', function () { hold = true; });
-card.addEventListener('focusout', function () { hold = false; });
-function loop(now) {
-var dt = last ? Math.min(now - last, 100) : 0;
-last = now;
-if (!hold && !document.hidden) { el += dt; }
-if (cur === 1) { render2(Math.max(0, el)); }
-if (el >= DUR[cur]) { show(cur + 1); }
-requestAnimationFrame(loop);
-}
-show(0);
-if (reduce) {
-var s1 = document.querySelector('#sc-1 svg');
-if (s1 && s1.pauseAnimations) { s1.pauseAnimations(); }
-} else {
-requestAnimationFrame(loop);
-}
 })();
 </script>
 </body>
